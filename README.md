@@ -6,7 +6,7 @@ Material suplementar do artigo **"Efeito de Explicações na Revisão de Testes 
 - **Orientadora:** Profa. Dra. Maria Lencastre
 - **Instituição:** Programa de Pós-Graduação em Engenharia de Computação (PPGEC), Universidade de Pernambuco (UPE)
 
-## Conteúdo desta versão (v1.0, pré-coleta)
+## Conteúdo desta versão (v1.1, pré-coleta)
 
 ### `rsl/` Revisão sistemática da literatura (concluída)
 
@@ -15,7 +15,7 @@ RSL sobre sistemas multiagente com explicabilidade aplicados à garantia da qual
 | Arquivo | Conteúdo |
 |---|---|
 | `originais/01_Protocolo_RSL_v1.8.docx` (PDF em `pdf/`) | Protocolo: questões de pesquisa, PICOC, *strings* de busca, bases, critérios de inclusão e exclusão, avaliação de qualidade, ficha de extração, síntese e ameaças à validade |
-| `originais/02_Triagem_Fase1_150_referencias_v1.1.xlsx` | Resultado da busca e triagem por título e resumo (Fase 1), com motivo de cada decisão |
+| `originais/02_Triagem_Fase1_140_referencias_v1.1.xlsx` | Resultado da busca (140 registros; a meta inicial era 150) e triagem por título e resumo (Fase 1), com o motivo de cada decisão e as *strings* de busca de cada base |
 | `originais/03_Fase2_Leitura_Completa_17_estudos.xlsx` | Leitura completa dos 17 estudos aprovados na Fase 1 (Fase 2), com evidências da decisão |
 | `originais/03b_Exclusoes_Fase2.txt` | Justificativa dos 2 estudos excluídos na Fase 2 |
 | `originais/04_Avaliacao_Qualidade.docx` (PDF em `pdf/`) | Avaliação de qualidade dos estudos (checklist de 10 questões, corte 4,0) |
@@ -25,6 +25,34 @@ RSL sobre sistemas multiagente com explicabilidade aplicados à garantia da qual
 | `originais/08_Resultados_Sintese_v2.docx` (PDF em `pdf/`) | Relatório dos resultados da síntese |
 
 Os textos completos dos estudos primários não são redistribuídos, por direitos autorais. As referências completas estão nas planilhas.
+
+### Numeração dos estudos
+
+Duas numerações aparecem nos arquivos. A triagem (02) e a leitura completa (03) usam a numeração da Fase 2, com 17 estudos. Os demais arquivos usam a numeração final, com 15 estudos, que vale para o artigo.
+
+| Fase 2 (17 estudos) | Final (15 estudos) | Estudo |
+|---|---|---|
+| S01 a S10 | S01 a S10 | inalterados |
+| S11 | excluído (CE4) | Multi-Agent Code Verification via Information Theory |
+| S12 | S11 | AutoCodeSherpa |
+| S13 | S12 | EvoGraphCoder |
+| S14 | S13 | AMP-SRD |
+| S15 | excluído (CE2) | Agentic AI with Knowledge-Based Reasoning for Vulnerability Triage |
+| S16 | S14 | FaultSeeker |
+| S17 | S15 | Tese de Lopez, Cap. 5 (AITPG) |
+
+### Processo de revisão
+
+A triagem, a leitura completa, a avaliação de qualidade e a extração foram feitas por um único revisor, o autor. Um segundo revisor validou os casos de dúvida, que estão listados na aba "Decisões em aberto" do arquivo 03, com a decisão final de cada um. O protocolo previa dois revisores independentes em todas as etapas. Essa diferença entre o previsto e o executado é uma limitação da revisão.
+
+### Duas contagens de confiança
+
+A síntese traz duas contagens que não se contradizem:
+
+- "Pontuação de confiança" como técnica de XAI aparece em 6 estudos (campo D2).
+- "Número de confiança" aparece em 8 estudos, e só 1 deles o calibra contra uma referência (achado RQ4-15, aba "9.5 Achados"). Esta contagem inclui também a decomposição de escore (S04) e a incerteza calibrada (S15).
+
+O artigo usa a segunda contagem.
 
 ### `experimento/` Protocolo do experimento controlado
 
@@ -41,6 +69,11 @@ Os itens abaixo serão publicados como nova versão deste mesmo registro, sob o 
 - dados anonimizados e *scripts* de análise.
 
 Esses itens ficam de fora agora porque, antes da coleta, dariam aos participantes acesso às respostas.
+
+## Histórico de versões
+
+- **v1.1** (05/12/2026): numeração dos estudos corrigida na avaliação de qualidade (04); decisões finais registradas na aba "Decisões em aberto" (03); nota de numeração na triagem e na leitura completa; arquivo de triagem renomeado (140 registros); texto alternativo das figuras da síntese corrigido; seções sobre numeração, processo de revisão e contagens de confiança neste README.
+- **v1.0** (05/12/2026): versão inicial.
 
 ## Como citar
 
