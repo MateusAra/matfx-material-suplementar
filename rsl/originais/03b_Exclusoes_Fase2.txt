@@ -1,0 +1,14 @@
+Estudos retirados do corpus na Fase 2 (leitura completa) - 28/08/2026
+
+S11 - Multi-Agent Code Verification via Information Theory (Rajan, arXiv:2511.16708)
+    CE4 - XAI apenas de passagem, sem relacao com o comportamento dos agentes.
+    Decisao fechada.
+
+S15 - Agentic AI with Knowledge-Based Reasoning for Automated Vulnerability Triage (IC2PCT 2026)
+    CI1 nao confirmado no texto completo / CE2. A releitura de 27/08/2026 discorda
+    da decisao de 01/08/2026, que aceitou o MAS com base no formalismo da Secao V.
+    PENDENTE DE CONFIRMACAO DA DUPLA - se a decisao anterior prevalecer, este PDF volta
+    para a pasta Aceitos. Ha uma copia do mesmo artigo na pasta Duvida.
+
+Fundamentacao completa: Triagem_Busca_4Bases_150.xlsx (aba Aceitos, colunas J-N)
+e Fase2_Leitura_Completa_17_estudos.xlsx (aba Evidencia).

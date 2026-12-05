@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Se usar este material, cite-o como abaixo."
+title: "Material suplementar: Efeito de explicações na revisão de testes gerados por um sistema multiagente"
+authors:
+  - family-names: "Araujo"
+    given-names: "Mateus de Sousa"
+    affiliation: "Universidade de Pernambuco (UPE), PPGEC"
+version: "1.0"
+date-released: "2026-12-05"
+license: CC-BY-4.0
+keywords:
+  - "multi-agent systems"
+  - "software testing"
+  - "explainable AI"
+  - "controlled experiment"
+  - "systematic literature review"
