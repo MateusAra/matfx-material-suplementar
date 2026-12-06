@@ -2,7 +2,7 @@
 
 **Pesquisa:** Efeito de explicações na revisão de testes gerados por um sistema multiagente: um experimento controlado com profissionais de QA
 **Autor:** Mateus de Sousa Araujo, PPGEC/UPE. **Orientadora:** Profa. Dra. Maria Lencastre.
-**Versão:** 1.1, de dezembro de 2026, anterior à coleta de dados. A taxa de adoção, presente na versão 1.0, foi retirada por ser redundante com a acurácia e a aceitação indevida.
+**Versão:** 1.2 do registro, de dezembro de 2026, anterior à coleta de dados. A taxa de adoção, presente nas versões 1.0 e 1.1, foi retirada por ser redundante com a acurácia e a aceitação indevida.
 
 > **O que está fora desta versão.** A lista dos defeitos inseridos no sistema-alvo, o código do sistema-alvo, o registro de decisões congelado, os pacotes A e B e o gabarito só entram depois da coleta, numa nova versão deste mesmo registro. Publicá-los antes daria aos participantes acesso às respostas.
 
