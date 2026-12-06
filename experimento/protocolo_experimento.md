@@ -2,7 +2,7 @@
 
 **Pesquisa:** Efeito de explicações na revisão de testes gerados por um sistema multiagente: um experimento controlado com profissionais de QA
 **Autor:** Mateus de Sousa Araujo, PPGEC/UPE. **Orientadora:** Profa. Dra. Maria Lencastre.
-**Versão:** 1.0, de dezembro de 2026, anterior à coleta de dados.
+**Versão:** 1.1, de dezembro de 2026, anterior à coleta de dados. A taxa de adoção, presente na versão 1.0, foi retirada por ser redundante com a acurácia e a aceitação indevida.
 
 > **O que está fora desta versão.** A lista dos defeitos inseridos no sistema-alvo, o código do sistema-alvo, o registro de decisões congelado, os pacotes A e B e o gabarito só entram depois da coleta, numa nova versão deste mesmo registro. Publicá-los antes daria aos participantes acesso às respostas.
 
@@ -15,12 +15,12 @@
 - **OE1:** desenvolver um agente explicador que use os registros de um MAS de teste para gerar a explicação de cada teste.
 - **OE2:** construir um gabarito de referência, independente da explicação, que classifique cada teste como aceitar, corrigir ou descartar.
 - **OE3:** planejar e conduzir um experimento controlado em que profissionais de QA revisem testes com e sem explicação.
-- **OE4:** determinar se a explicação altera a acurácia, a aceitação indevida, o tempo de revisão, a confiança do revisor e a taxa de adoção, estimando a magnitude de cada efeito.
+- **OE4:** determinar se a explicação altera a acurácia, a aceitação indevida, o tempo de revisão e a confiança do revisor, estimando a magnitude de cada efeito.
 
 **Questões de pesquisa:**
 
 - **QP1:** a explicação altera a acurácia das decisões e a aceitação indevida?
-- **QP2:** a explicação altera o tempo de revisão, a confiança do revisor e a taxa de adoção?
+- **QP2:** a explicação altera o tempo de revisão e a confiança do revisor?
 
 **Hipóteses nulas (QP1):**
 
@@ -113,7 +113,7 @@ A concordância entre os avaliadores é medida pelo coeficiente kappa de Cohen. 
 | Participantes | 15 a 20 profissionais de QA da indústria, com ao menos um ano de experiência em QA e leitura de código Python; excluídos os avaliadores do gabarito e quem participou da construção do sistema-alvo ou do MATF-X |
 | Desenho | *Crossover* 2×2: o Grupo 1 revisa A sem explicação e B com explicação; o Grupo 2, A com explicação e B sem explicação |
 | Alocação | Sorteio em blocos; desistências são repostas no grupo menor |
-| Variáveis dependentes | Principais: acurácia e aceitação indevida. Secundárias: tempo de revisão, confiança do revisor e taxa de adoção |
+| Variáveis dependentes | Principais: acurácia e aceitação indevida. Secundárias: tempo de revisão e confiança do revisor |
 | Instrumentos | Formulário de triagem, termo de consentimento, vídeo de treinamento, interface de revisão e questionário final |
 
 **Sessão.** É assíncrona e não supervisionada, com *link* individual opaco e prazo de 7 dias. A duração estimada é de 1h30 a 2h, e as etapas são:
@@ -142,7 +142,6 @@ Nenhum instrumento menciona as hipóteses.
 |---|---|
 | Acurácia | Proporção das decisões que coincidem com o gabarito |
 | Aceitação indevida | Proporção dos testes que o gabarito classifica como corrigir ou descartar e que o participante aceitou |
-| Taxa de adoção | Proporção dos testes aceitos que o gabarito também indica aceitar |
 | Tempo de revisão | Tempo ativo médio por teste, descontados os períodos de inatividade |
 | Confiança do revisor | Média das notas de confiança atribuídas pelo participante |
 
@@ -153,7 +152,7 @@ Nenhum instrumento menciona as hipóteses.
 - O tamanho do efeito é a correlação bisserial de postos.
 - Os valores-p são ajustados pelo procedimento de Holm separadamente em cada família:
   - principal: acurácia e aceitação indevida;
-  - secundária: tempo, confiança do revisor e taxa de adoção.
+  - secundária: tempo e confiança do revisor.
 
 **Verificações complementares:**
 

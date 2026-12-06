@@ -6,7 +6,7 @@ Material suplementar do artigo **"Efeito de Explicações na Revisão de Testes 
 - **Orientadora:** Profa. Dra. Maria Lencastre
 - **Instituição:** Programa de Pós-Graduação em Engenharia de Computação (PPGEC), Universidade de Pernambuco (UPE)
 
-## Conteúdo desta versão (v1.1, pré-coleta)
+## Conteúdo desta versão (v1.2, pré-coleta)
 
 ### `rsl/` Revisão sistemática da literatura (concluída)
 
@@ -72,6 +72,7 @@ Esses itens ficam de fora agora porque, antes da coleta, dariam aos participante
 
 ## Histórico de versões
 
+- **v1.2** (06/12/2026): taxa de adoção retirada do protocolo do experimento, por ser redundante com a acurácia e a aceitação indevida.
 - **v1.1** (05/12/2026): numeração dos estudos corrigida na avaliação de qualidade (04); decisões finais registradas na aba "Decisões em aberto" (03); nota de numeração na triagem e na leitura completa; arquivo de triagem renomeado (140 registros); texto alternativo das figuras da síntese corrigido; seções sobre numeração, processo de revisão e contagens de confiança neste README.
 - **v1.0** (05/12/2026): versão inicial.
 
