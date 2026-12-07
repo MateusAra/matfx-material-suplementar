@@ -1,6 +1,6 @@
 {
-  "title": "Material suplementar: Efeito de explicações na revisão de testes gerados por um sistema multiagente",
-  "description": "Material suplementar do artigo 'Efeito de Explicações na Revisão de Testes Gerados por um Sistema Multiagente: Um Experimento Controlado com Profissionais de QA' (PPGEC/UPE). Versão 1.2, pré-coleta: pacote da revisão sistemática da literatura (protocolo, triagem, avaliação de qualidade, extração e síntese) e protocolo do experimento controlado. Sistema-alvo, defeitos inseridos, gabarito e dados serão adicionados em versão posterior à coleta.",
+  "title": "Material suplementar: Explicar ajuda o QA a decidir? Efeito da justificativa e do grau de confiança na revisão de testes gerados por um sistema multiagente",
+  "description": "Material suplementar do artigo 'Explicar Ajuda o QA a Decidir? Efeito da Justificativa e do Grau de Confiança na Revisão de Testes Gerados por um Sistema Multiagente' (PPGEC/UPE). Versão 1.3, pré-coleta: pacote da revisão sistemática da literatura (protocolo, triagem, avaliação de qualidade, extração e síntese) e protocolo do experimento controlado. Sistema-alvo, defeitos inseridos, gabarito e dados serão adicionados em versão posterior à coleta.",
   "upload_type": "dataset",
   "creators": [
     {"name": "Araujo, Mateus de Sousa", "affiliation": "Universidade de Pernambuco (UPE), PPGEC"}
@@ -8,5 +8,5 @@
   "license": "cc-by-4.0",
   "language": "por",
   "keywords": ["multi-agent systems", "software testing", "explainable AI", "controlled experiment", "systematic literature review", "quality assurance"],
-  "version": "1.2"
+  "version": "1.3"
 }

@@ -1,14 +1,14 @@
 # Protocolo do experimento controlado (versão pré-coleta)
 
-**Pesquisa:** Efeito de explicações na revisão de testes gerados por um sistema multiagente: um experimento controlado com profissionais de QA
+**Pesquisa:** Explicar ajuda o QA a decidir? Efeito da justificativa e do grau de confiança na revisão de testes gerados por um sistema multiagente: um experimento controlado com profissionais de QA
 **Autor:** Mateus de Sousa Araujo, PPGEC/UPE. **Orientadora:** Profa. Dra. Maria Lencastre.
-**Versão:** 1.2 do registro, de dezembro de 2026, anterior à coleta de dados. A taxa de adoção, presente nas versões 1.0 e 1.1, foi retirada por ser redundante com a acurácia e a aceitação indevida.
+**Versão:** 1.3 do registro, de dezembro de 2026, anterior à coleta de dados. A taxa de adoção, presente nas versões 1.0 e 1.1, foi retirada por ser redundante com a acurácia e a aceitação indevida.
 
 > **O que está fora desta versão.** A lista dos defeitos inseridos no sistema-alvo, o código do sistema-alvo, o registro de decisões congelado, os pacotes A e B e o gabarito só entram depois da coleta, numa nova versão deste mesmo registro. Publicá-los antes daria aos participantes acesso às respostas.
 
 ## 1. Objetivos e questões de pesquisa
 
-**Objetivo geral:** avaliar experimentalmente o efeito de explicações na revisão, por profissionais de QA, de testes gerados por um sistema multiagente (MAS): na acurácia das decisões, na aceitação indevida, no tempo de revisão e na confiança do revisor.
+**Objetivo geral:** avaliar experimentalmente o efeito da explicação (justificativa e grau de confiança) na revisão, por profissionais de QA, de testes gerados por um sistema multiagente (MAS): na acurácia das decisões, na aceitação indevida, no tempo de revisão e na confiança do revisor.
 
 **Objetivos específicos:**
 

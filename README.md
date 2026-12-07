@@ -1,12 +1,12 @@
-# Material suplementar: Efeito de explicações na revisão de testes gerados por um sistema multiagente
+# Material suplementar: Explicar ajuda o QA a decidir? Efeito da justificativa e do grau de confiança na revisão de testes gerados por um sistema multiagente
 
-Material suplementar do artigo **"Efeito de Explicações na Revisão de Testes Gerados por um Sistema Multiagente: Um Experimento Controlado com Profissionais de QA"**. O artigo é o projeto final da disciplina de Engenharia de Software Experimental e a proposta de dissertação de mestrado do autor.
+Material suplementar do artigo **"Explicar Ajuda o QA a Decidir? Efeito da Justificativa e do Grau de Confiança na Revisão de Testes Gerados por um Sistema Multiagente"**. O artigo é o projeto final da disciplina de Engenharia de Software Experimental e a proposta de dissertação de mestrado do autor.
 
 - **Autor:** Mateus de Sousa Araujo (msa1@ecomp.poli.br)
 - **Orientadora:** Profa. Dra. Maria Lencastre
 - **Instituição:** Programa de Pós-Graduação em Engenharia de Computação (PPGEC), Universidade de Pernambuco (UPE)
 
-## Conteúdo desta versão (v1.2, pré-coleta)
+## Conteúdo desta versão (v1.3, pré-coleta)
 
 ### `rsl/` Revisão sistemática da literatura (concluída)
 
@@ -72,6 +72,7 @@ Esses itens ficam de fora agora porque, antes da coleta, dariam aos participante
 
 ## Histórico de versões
 
+- **v1.3** (07/12/2026): título alinhado ao do artigo, que passa a nomear a forma de explicação avaliada (justificativa e grau de confiança).
 - **v1.2** (06/12/2026): taxa de adoção retirada do protocolo do experimento, por ser redundante com a acurácia e a aceitação indevida.
 - **v1.1** (05/12/2026): numeração dos estudos corrigida na avaliação de qualidade (04); decisões finais registradas na aba "Decisões em aberto" (03); nota de numeração na triagem e na leitura completa; arquivo de triagem renomeado (140 registros); texto alternativo das figuras da síntese corrigido; seções sobre numeração, processo de revisão e contagens de confiança neste README.
 - **v1.0** (05/12/2026): versão inicial.
