@@ -6,7 +6,7 @@ Material suplementar do artigo **"Explicar Ajuda o QA a Decidir? Efeito da Justi
 - **Orientadora:** Profa. Dra. Maria Lencastre
 - **Instituição:** Programa de Pós-Graduação em Engenharia de Computação (PPGEC), Universidade de Pernambuco (UPE)
 
-## Conteúdo desta versão (v1.3, pré-coleta)
+## Conteúdo desta versão (v1.4, pré-coleta)
 
 ### `rsl/` Revisão sistemática da literatura (concluída)
 
@@ -72,6 +72,7 @@ Esses itens ficam de fora agora porque, antes da coleta, dariam aos participante
 
 ## Histórico de versões
 
+- **v1.4** (09/12/2026): descrição do processo de revisão da RSL corrigida: a segunda autora revisou e validou os artefatos de todas as etapas, e não apenas os casos de dúvida.
 - **v1.3** (07/12/2026): título alinhado ao do artigo, que passa a nomear a forma de explicação avaliada (justificativa e grau de confiança).
 - **v1.2** (06/12/2026): taxa de adoção retirada do protocolo do experimento, por ser redundante com a acurácia e a aceitação indevida.
 - **v1.1** (05/12/2026): numeração dos estudos corrigida na avaliação de qualidade (04); decisões finais registradas na aba "Decisões em aberto" (03); nota de numeração na triagem e na leitura completa; arquivo de triagem renomeado (140 registros); texto alternativo das figuras da síntese corrigido; seções sobre numeração, processo de revisão e contagens de confiança neste README.
