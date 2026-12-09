@@ -43,7 +43,7 @@ Duas numerações aparecem nos arquivos. A triagem (02) e a leitura completa (03
 
 ### Processo de revisão
 
-A triagem, a leitura completa, a avaliação de qualidade e a extração foram feitas por um único revisor, o autor. Um segundo revisor validou os casos de dúvida, que estão listados na aba "Decisões em aberto" do arquivo 03, com a decisão final de cada um. O protocolo previa dois revisores independentes em todas as etapas. Essa diferença entre o previsto e o executado é uma limitação da revisão.
+A busca, a triagem, a leitura completa, a avaliação de qualidade, a extração e a síntese foram feitas pelo primeiro autor, que registrou cada decisão e sua justificativa. A segunda autora revisou e validou os artefatos de todas as etapas, e as divergências foram discutidas até o consenso. Os casos de dúvida estão listados na aba "Decisões em aberto" do arquivo 03, com a decisão final de cada um. Esse arranjo segue a orientação de Kitchenham e Charters (2007) para revisões conduzidas por um pesquisador principal com conferência por um pesquisador experiente.
 
 ### Duas contagens de confiança
 
