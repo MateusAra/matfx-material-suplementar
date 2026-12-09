@@ -6,7 +6,7 @@ Material suplementar do artigo **"Explicar Ajuda o QA a Decidir? Efeito da Justi
 - **Orientadora:** Profa. Dra. Maria Lencastre
 - **Instituição:** Programa de Pós-Graduação em Engenharia de Computação (PPGEC), Universidade de Pernambuco (UPE)
 
-## Conteúdo desta versão (v1.4, pré-coleta)
+## Conteúdo desta versão (v1.5, pré-coleta)
 
 ### `rsl/` Revisão sistemática da literatura (concluída)
 
@@ -23,6 +23,7 @@ RSL sobre sistemas multiagente com explicabilidade aplicados à garantia da qual
 | `originais/06_Extracao_consolidada_v3.4.xlsx` | Extração consolidada, recontagens e conferências |
 | `originais/07_Sintese_v2.xlsx` | Síntese por questão de pesquisa |
 | `originais/08_Resultados_Sintese_v2.docx` (PDF em `pdf/`) | Relatório dos resultados da síntese |
+| `09_Quadro_comparativo_MATF-X.md` | Comparação dos 15 estudos e do MATF-X em cinco dimensões (arquitetura, momento da explicação, pessoa que decide, avaliação e fidelidade) |
 
 Os textos completos dos estudos primários não são redistribuídos, por direitos autorais. As referências completas estão nas planilhas.
 
@@ -72,6 +73,7 @@ Esses itens ficam de fora agora porque, antes da coleta, dariam aos participante
 
 ## Histórico de versões
 
+- **v1.5** (09/12/2026): quadro comparativo dos estudos da RSL e do MATF-X (`rsl/09_Quadro_comparativo_MATF-X.md`), retirado do texto do projeto de pesquisa por limite de páginas.
 - **v1.4** (09/12/2026): descrição do processo de revisão da RSL corrigida: a segunda autora revisou e validou os artefatos de todas as etapas, e não apenas os casos de dúvida.
 - **v1.3** (07/12/2026): título alinhado ao do artigo, que passa a nomear a forma de explicação avaliada (justificativa e grau de confiança).
 - **v1.2** (06/12/2026): taxa de adoção retirada do protocolo do experimento, por ser redundante com a acurácia e a aceitação indevida.
